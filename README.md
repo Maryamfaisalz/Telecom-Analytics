@@ -6,6 +6,8 @@ This project analyzes customer churn data from a telecommunications company. It 
 
 The analysis uses Python to examine customer tenure, contract type, payment method, subscribed services, monthly charges, and other customer details.
 
+**Project type:** Exploratory Data Analysis (EDA), statistical analysis, customer segmentation, and business analytics.
+
 ## 2. Business Problem
 
 Customer churn can reduce a telecom company’s customer base and recurring revenue. Without understanding which customers are more likely to leave, the company may struggle to focus its retention efforts.
