@@ -37,7 +37,7 @@ The columns describe:
 - **Account details:** tenure, Contract, PaperlessBilling, PaymentMethod, MonthlyCharges, TotalCharges
 - **Churn outcome:** Churn
 
-`customerID` identifies a customer; it is not a measure of customer behavior. In the raw CSV, `TotalCharges` is read as text and has 11 blank values, so it should be converted to a numeric type before calculations.
+customerID identifies a customer; it is not a measure of customer behavior. In the raw CSV, TotalCharges is read as text and has 11 blank values, so it should be converted to a numeric type before calculations.
 
 ## 5. Tools & Technologies
 
