@@ -25,17 +25,17 @@ This project explores churn patterns in the customer data to help identify group
 
 ## 4. Dataset Description
 
-The project uses the `Telco-Customer-Churn.csv` dataset.
+The project uses the Telco-Customer-Churn.csv dataset.
 
 The dataset contains **7,043 customer records** and **21 columns**. Each row represents one customer.
 
 The columns describe:
 
-- **Customer details:** `customerID`
-- **Demographics and household:** `gender`, `SeniorCitizen`, `Partner`, `Dependents`
-- **Subscribed services:** `PhoneService`, `MultipleLines`, `InternetService`, `OnlineSecurity`, `OnlineBackup`, `DeviceProtection`, `TechSupport`, `StreamingTV`, `StreamingMovies`
-- **Account details:** `tenure`, `Contract`, `PaperlessBilling`, `PaymentMethod`, `MonthlyCharges`, `TotalCharges`
-- **Churn outcome:** `Churn`
+- **Customer details:** customerID
+- **Demographics and household:** gender, SeniorCitizen, Partner, Dependents
+- **Subscribed services:** PhoneService, MultipleLines, InternetService, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies
+- **Account details:** tenure, Contract, PaperlessBilling, PaymentMethod, MonthlyCharges, TotalCharges
+- **Churn outcome:** Churn
 
 `customerID` identifies a customer; it is not a measure of customer behavior. In the raw CSV, `TotalCharges` is read as text and has 11 blank values, so it should be converted to a numeric type before calculations.
 
