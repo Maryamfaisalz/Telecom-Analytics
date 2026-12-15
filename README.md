@@ -100,8 +100,6 @@ Based on the analysis of the supplied dataset:
 - **Services:** Churn was higher among customers without OnlineSecurity or TechSupport than among customers with those services.
 - **Initial segment to investigate:** Month-to-month customers with 0–12 months of tenure had a **51.35%** churn rate (1,024 churned customers out of 1,994).
 
-The tenure ranges above are different groupings, so their rates should be interpreted separately. These findings describe patterns in the dataset and do not establish what caused customers to churn.
-
 ## 9. Business Recommendations
 
 Potential areas for further investigation include:
